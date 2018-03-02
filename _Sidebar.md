@@ -1,3 +1,3 @@
-* [html]
-* [css]
-* [javascript]
+* [html](html)
+* [css](css)
+* [javascript](javascript)
