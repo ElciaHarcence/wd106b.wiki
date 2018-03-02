@@ -1,5 +1,5 @@
 # HTML
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
