@@ -8,7 +8,7 @@
 <img src="https://media.tenor.com/images/112862d1c9be429b6b55d654ed248eac/raw" alt="FML" width="500" height="600">
 
 <p title="I'm idiot sandwich">
-I'm a stupid sandwich</p>
+** I'm a stupid sandwich **</p>
 
 </body>
 </html>
