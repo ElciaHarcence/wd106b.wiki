@@ -5,9 +5,12 @@
 
 <h2 title="I'm a header">FML</h2>
 
+<img src="https://media.tenor.com/images/112862d1c9be429b6b55d654ed248eac/raw" alt="FML" width="500" height="600">
+
 <p title="I'm a stupid sandwich">
 Mouse over this paragraph, to display the title attribute as a tooltip.
 </p>
+
 
 </body>
 </html>
